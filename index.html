@@ -76,7 +76,7 @@ const galleryCaptions=[
  ['Gili Air & Gili Meno','Glass bottom boat','Bersepeda di Gili Trawangan'],
  ['Pulau Kenawa','Pulau Paserang','Penyebrangan ferry Lombok–Sumbawa']];
 let galleryUrls={};
-function renderGallery(i,big){return `<div class="gallery${big?' big':''}">${tourGalleryFiles[i].map((f,j)=>`<figure data-gallery="${i}-${j}"><img src="https://images.unsplash.com/${tourGalleryPhotos[i][j]}?auto=format&fit=crop&w=700&q=70" alt="${galleryCaptions[i][j]}" loading="lazy"><figcaption>${galleryCaptions[i][j]}</figcaption></figure>`).join('')}</div>`}
+function renderGallery(i,big){return `<div class="gallery${big?' big':''}">${tourGalleryFiles[i].map((f,j)=>`<figure data-gallery="${i}-${j}" title="Klik untuk melihat gambar lebih besar" onclick="window.open(this.querySelector('img').src,'_blank')"><img src="https://images.unsplash.com/${tourGalleryPhotos[i][j]}?auto=format&fit=crop&w=700&q=70" alt="${galleryCaptions[i][j]}" loading="lazy"><figcaption>${galleryCaptions[i][j]}</figcaption></figure>`).join('')}</div>`}
 function applyGalleryImages(scope){document.querySelectorAll(scope+' [data-gallery]').forEach(el=>{let p=el.dataset.gallery.split('-'),u=galleryUrls[tourGalleryFiles[+p[0]][+p[1]].toLowerCase()];if(u){let img=el.querySelector('img');if(img)img.src=u}})}
 // Rencana perjalanan & fasilitas tour harian (adaptasi referensi publik, dapat disesuaikan)
 const dayExclude=['Makan malam','Keperluan pribadi lainnya'];
