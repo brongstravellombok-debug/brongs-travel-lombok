@@ -8,10 +8,18 @@ CARA MENJALANKAN:
 3. Website bisa diuji secara lokal tanpa instalasi atau server.
 4. Nomor WhatsApp bisnis (0851-3730-2795) sudah terpasang langsung di website.
 
-PUBLIKASI GRATIS:
-- GitHub Pages: buat repository publik, upload index.html, aktifkan Settings > Pages > Deploy from branch.
-- Netlify: drag-and-drop folder hasil ekstrak ke Netlify Drop.
-Keduanya dapat memberikan URL publik HTTPS gratis. Domain sendiri bersifat opsional dan biasanya berbayar.
+PUBLIKASI GRATIS (AKTIF):
+- Hosting saat ini: GitHub Pages dari repository publik brongstravellombok-debug/brongs-travel-lombok, branch main, folder root (/).
+- URL bawaan: https://brongstravellombok-debug.github.io/brongs-travel-lombok/
+- Domain kustom: brongstravellombok.com (file CNAME ada di root repo, disertai file .nojekyll agar GitHub Pages tidak memproses Jekyll).
+- DNS di Hostinger (nameserver ns1.dns-parking.com / ns2.dns-parking.com):
+  A    @    185.199.108.153
+  A    @    185.199.109.153
+  A    @    185.199.110.153
+  A    @    185.199.111.153
+  CNAME www brongstravellombok-debug.github.io
+- Cara update website: edit file di folder ini, lalu commit & push ke branch main. GitHub Pages otomatis publish dalam beberapa menit. Tidak perlu lagi membuat/mengupload ZIP ke Netlify.
+- Repository harus tetap publik agar API gambar GitHub (https://api.github.com/repos/brongstravellombok-debug/brongs-travel-lombok/contents/assets/tours) bisa diakses tanpa login.
 
 CATATAN PENTING:
 - Harga sewa mobil dan paket wisata dalam demo diambil sebagai harga referensi yang terlihat pada situs The Langkah Travel saat pengembangan. Brongs Travel Lombok harus memverifikasi, menyetujui, dan menyesuaikan harga/fasilitas sebelum dipublikasikan.
